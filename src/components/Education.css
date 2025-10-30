@@ -1,0 +1,120 @@
+.education-section {
+  padding: 100px 60px;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.education-title {
+  text-align: center;
+  font-size: 2.2rem;
+  color: var(--accent-color);
+  margin-bottom: 60px;
+  font-weight: 700;
+}
+
+/* Timeline Container */
+.timeline {
+  position: relative;
+  max-width: 800px;
+  margin: auto;
+  padding-left: 20px;
+}
+
+/* Vertical Line */
+.timeline::after {
+  content: "";
+  position: absolute;
+  width: 4px;
+  background-color: var(--accent-color);
+  top: 0;
+  bottom: 0;
+  left: 25px;
+  margin-left: -2px;
+}
+
+/* Each Item */
+.timeline-item {
+  position: relative;
+  margin: 40px 0;
+  padding-left: 60px;
+}
+
+/* Icon Circle */
+.timeline-icon {
+  position: absolute;
+  left: 0;
+  background-color: var(--accent-color);
+  color: #fff;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Card Content */
+.timeline-content {
+  background-color: rgba(0, 0, 0, 0.05);
+  padding: 20px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+body.dark .timeline-content {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.timeline-content:hover {
+  transform: translateY(-6px);
+}
+
+/* Text Styles */
+.timeline-content h3 {
+  color: var(--accent-color);
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+.duration {
+  font-size: 1rem;
+  color: var(--text-color);
+  opacity: 0.8;
+}
+
+.degree {
+  font-size: 1.1rem;
+  color: var(--text-color);
+  margin-top: 5px;
+}
+
+.score {
+  font-size: 1rem;
+  color: var(--text-color);
+  margin-top: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .education-section {
+    padding: 80px 30px;
+  }
+
+  .timeline::after {
+    left: 15px;
+  }
+
+  .timeline-item {
+    padding-left: 50px;
+  }
+
+  .timeline-icon {
+    width: 35px;
+    height: 35px;
+    font-size: 1rem;
+  }
+}

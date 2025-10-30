@@ -1,0 +1,105 @@
+/* ===== Navbar Base ===== */
+.navbar {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 50px;
+  box-sizing: border-box;
+  background-color: var(--nav-bg);
+  color: var(--text-color);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* ===== Left Side Menu ===== */
+.navbar-left .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: var(--accent-color);
+}
+
+/* ===== Right Side Theme Toggle ===== */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+/* Small circular theme button */
+.theme-toggle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  background-color: var(--accent-color);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.1);
+  background-color: var(--text-color);
+  color: var(--bg-color);
+}
+
+/* ===== Themes ===== */
+body.light {
+  --nav-bg: #ffffff;
+  --bg-color: #f2f4f7;
+  --text-color: #1e1e1e;
+  --accent-color: #007bff;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+body.dark {
+  --nav-bg: #181818;
+  --bg-color: #121212;
+  --text-color: #f5f5f5;
+  --accent-color: #00bfff;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 10px 25px;
+  }
+
+  .nav-links {
+    gap: 15px;
+    font-size: 0.9rem;
+  }
+
+  .theme-toggle {
+    width: 28px;
+    height: 28px;
+    font-size: 1rem;
+  }
+}

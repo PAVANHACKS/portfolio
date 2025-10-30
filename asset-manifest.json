@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "/PAVANHACKS/portfolio/static/css/main.9aec76d9.css",
+    "main.js": "/PAVANHACKS/portfolio/static/js/main.91ec68c8.js",
+    "static/js/453.6264690d.chunk.js": "/PAVANHACKS/portfolio/static/js/453.6264690d.chunk.js",
+    "static/media/Python.jpg": "/PAVANHACKS/portfolio/static/media/Python.6e2edeb0fba4b86aa1b3.jpg",
+    "static/media/software_engineer_intern certificate_page-0001.jpg": "/PAVANHACKS/portfolio/static/media/software_engineer_intern certificate_page-0001.d7dd32acda6ab86f8726.jpg",
+    "static/media/Introduction_to_Cybersecurity_certificate_.jpg": "/PAVANHACKS/portfolio/static/media/Introduction_to_Cybersecurity_certificate_.cc0a03f085014f940f23.jpg",
+    "static/media/CertificateOfCompletion_The Cybersecurity Threat Landscape_page-0001.jpg": "/PAVANHACKS/portfolio/static/media/CertificateOfCompletion_The Cybersecurity Threat Landscape_page-0001.c2c2aa886321207b510c.jpg",
+    "static/media/certificate 1.png": "/PAVANHACKS/portfolio/static/media/certificate 1.e8113c4fb43cd8d1af0f.png",
+    "static/media/certificate.png": "/PAVANHACKS/portfolio/static/media/certificate.79b9f7b0ea18641c1dd5.png",
+    "static/media/spypro_workshop.jpg": "/PAVANHACKS/portfolio/static/media/spypro_workshop.244848ef58fa7fe7b8a3.jpg",
+    "static/media/Technohacks_internship.jpg": "/PAVANHACKS/portfolio/static/media/Technohacks_internship.834a1218a606f3e660df.jpg",
+    "static/media/microsoft 2.0.jpg": "/PAVANHACKS/portfolio/static/media/microsoft 2.0.909deb31030882468854.jpg",
+    "static/media/Ongc.jpg": "/PAVANHACKS/portfolio/static/media/Ongc.9a4425f8fea7c163ff4b.jpg",
+    "static/media/photome.jpg": "/PAVANHACKS/portfolio/static/media/photome.ec7a894362ad18daef11.jpg",
+    "static/media/infosys springboard.jpg": "/PAVANHACKS/portfolio/static/media/infosys springboard.6ed810e934c53acd45f7.jpg",
+    "static/media/aimers_certificate.jpg": "/PAVANHACKS/portfolio/static/media/aimers_certificate.6ec4a85f56751af88a09.jpg",
+    "index.html": "/PAVANHACKS/portfolio/index.html",
+    "main.9aec76d9.css.map": "/PAVANHACKS/portfolio/static/css/main.9aec76d9.css.map",
+    "main.91ec68c8.js.map": "/PAVANHACKS/portfolio/static/js/main.91ec68c8.js.map",
+    "453.6264690d.chunk.js.map": "/PAVANHACKS/portfolio/static/js/453.6264690d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9aec76d9.css",
+    "static/js/main.91ec68c8.js"
+  ]
+}
